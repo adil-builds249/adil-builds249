@@ -29,7 +29,7 @@ A MacBook rental service I built and shipped to test whether students and freela
 > [!NOTE]
 > The data said maybe. Then Apple, my employer at the time, launched an official lease program and said no on my behalf.
 
-### Sharia-Compliant Algorithmic Trading Bot
+### [Sharia-Compliant Algorithmic Trading Bot] · (https://github.com/adil-builds249/Shariah-Compliant-Trading-Bot)
 
 Python, Coinbase Advanced Trade API, running on a DigitalOcean VPS. Screens instruments for compliance before opening a position.
 
