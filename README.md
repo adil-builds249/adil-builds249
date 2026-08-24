@@ -27,9 +27,9 @@ I got here sideways. **Public Health** taught me how to read complicated systems
 A MacBook rental service I built and shipped to test whether students and freelancers would rent instead of buying. React, Firebase, Firestore. Every waitlist signup doubles as a price sensitivity data point, which was the whole reason to build it.
 
 > [!NOTE]
-> The data said maybe. Then Apple, my employer at the time, launched an official lease program and said no on my behalf.
+> The data said it was a good idea... Then Apple, my employer at the time, launched an official lease program and said "no" on my behalf.
 
-### [Sharia-Compliant Algorithmic Trading Bot] · (https://github.com/adil-builds249/Shariah-Compliant-Trading-Bot)
+### [Sharia-Compliant Algorithmic Trading Bot](https://github.com/adil-builds249/Shariah-Compliant-Trading-Bot)
 
 Python, Coinbase Advanced Trade API, running on a DigitalOcean VPS. Screens instruments for compliance before opening a position.
 
