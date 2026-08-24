@@ -14,7 +14,7 @@ I got here sideways. **Public Health** taught me how to read complicated systems
 
 **MS Information Systems @ CU Denver** — currently in Database Management: relational design, normalization, SQL.
 
-**AWS Certified Cloud Practitioner & Architect ** — exams scheduled.
+**AWS Certified Cloud Practitioner & Architect** — exams scheduled.
 
 **[100 Days of Python](https://github.com/adil-builds249/100-Days-of-Python)** — daily practice, everything committed as I go.
 
